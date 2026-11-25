@@ -1,0 +1,10 @@
+.mypy_cache
+.ruff_cache
+.venv
+build
+docs
+site
+
+__pycache__
+*.egg-info
+
