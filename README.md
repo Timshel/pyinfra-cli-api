@@ -42,7 +42,7 @@ options:
   --limit [LIMIT ...]   Further restrict the target hosts by name and group name.
   --tags [TAGS ...]     Restrict the operations.
   --debug-inventory     Display the inventory.
-  -y, --run-without-confirmation Run without confirmation
+  -y, --yes             Run without confirmation
 ```
 
 ## Restricting hosts at the `playbook`/`deploy` level.

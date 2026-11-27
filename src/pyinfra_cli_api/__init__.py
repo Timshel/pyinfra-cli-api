@@ -25,7 +25,7 @@ def cli(
     parser.add_argument("--limit", nargs="*", type=str, default=[], help="Further restrict the target hosts by name and group name.")
     parser.add_argument("--tags", nargs="*", type=str, default=[], help="Restrict the operations.")
     parser.add_argument("--debug-inventory", action="store_true", help="Display the inventory.")
-    parser.add_argument("-y", "--run-without-confirmation", action="store_true", help="Run without confirmation")
+    parser.add_argument("-y", "--yes", action="store_true", help="Run without confirmation")
     args = parser.parse_args()
 
     state = CliApi(
@@ -34,7 +34,7 @@ def cli(
         sub_limit=args.limit,
         connect=connect,
         debug_inventory=args.debug_inventory,
-        run_without_confirmation=args.run_without_confirmation,
+        run_without_confirmation=args.yes,
         tags=args.tags,
     )
     state.connect()
