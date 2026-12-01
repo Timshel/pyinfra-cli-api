@@ -1,4 +1,4 @@
-A library helper to use [pyinfra-cli](https://docs.pyinfra.com/en/3.x/cli.html) but with additional features.
+A library helper to use [pyinfra-cli](https://docs.pyinfra.com/en/3.x/cli.html) but with additional features ([pdoc](https://timshel.github.io/pyinfra-cli-api)).
 
 Coming from `Ansible` I missed :
 
@@ -28,7 +28,7 @@ state.add_op(
 state.run()
 ```
 
-Can the be run with:
+Can then be run with:
 
 ``` bash
 > python deploy.py --help
