@@ -1,4 +1,7 @@
-A library helper to use [pyinfra-cli](https://docs.pyinfra.com/en/3.x/cli.html) but with additional features ([pdoc](https://timshel.github.io/pyinfra-cli-api)).
+[![PyPI version](https://img.shields.io/pypi/v/pyinfra-cli-api.svg?color=blue)](https://pypi.org/project/pdoc3)
+[![pdoc](https://img.shields.io/badge/pdoc-pdoc.svg)](https://timshel.github.io/pyinfra-cli-api)
+
+A library helper to use [pyinfra-cli](https://docs.pyinfra.com/en/3.x/cli.html) but with additional features.
 
 Coming from `Ansible` I missed :
 
