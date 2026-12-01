@@ -1,7 +1,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/pyinfra-cli-api.svg?color=blue)](https://pypi.org/project/pyinfra-cli-api)
 [![pdoc](https://img.shields.io/badge/pdoc-pdoc.svg)](https://timshel.github.io/pyinfra-cli-api)
 
-A library helper to use [pyinfra-cli](https://docs.pyinfra.com/en/3.x/cli.html) but with additional features.
+Helper to use [pyinfra-cli](https://docs.pyinfra.com/en/3.x/cli.html) but with additional features.
 
 Coming from `Ansible` I missed :
 
@@ -9,7 +9,7 @@ Coming from `Ansible` I missed :
 - Running an operation on a specific/different host (`delegate_to`)
 - Tags support to filter operations
 
-The idea is to initialize the `cli` in the `deploy` allowwing to directly pass some configurations.
+The idea is to initialize the `cli` in the `deploy` allowing to directly pass some configuration.
 
 ```python
 from pyinfra.operations import files
@@ -65,7 +65,7 @@ The cli still support the `--limit` parameter to further restrict it if needed.
 ## Running an operation on a specific/different host (`delegate_to`)
 
 A separate `connect` parameter can be specified to retrieve the host facts (host need to be defined in the inventory).
-When adding an operation the host can be specified instead of the default one defined by the `limit`.
+When adding an operation the host can be specified instead of the default defined by the `limit`.
 
 ```python
 from pyinfra.operations import files
@@ -90,4 +90,4 @@ state.add_op(
 
 ## Tags support to filter operations
 
-When adding an operation tags can be defined. If the `--tags` cli parameter is used then only operations with a matching tag will be considered.
+When adding an operation tags can be defined. If the `--tags` cli parameter is used then only operations with a matching tag will be resolved.
