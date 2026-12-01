@@ -14,6 +14,23 @@ def cli(
     :param inventory: The default inventory file name, can be override by the `ìnventory` argument.
     :param limit: Restrict the inventory to only a subset of hosts, further limited with `--limit` argument.
     :param connect: A subset of ``pyinfra.api.host.Host`` from which to retrieve facts but not included in default operations.
+
+    Deploy will then support the following cli arguments:
+
+    ``` bash
+    > python deploy.py --help
+    usage: pyinfra_cli_api [-h] [--limit [LIMIT ...]] [--tags [TAGS ...]] [--debug-inventory] [-y] [inventory]
+
+    positional arguments:
+      inventory             Inventory file, override the `inventory` parameter
+
+    options:
+      -h, --help            show this help message and exit
+      --limit [LIMIT ...]   Further restrict the target hosts by name and group name.
+      --tags [TAGS ...]     Restrict the operations.
+      --debug-inventory     Display the inventory.
+      -y, --yes             Run without confirmation
+    ```
     """
 
     parser = argparse.ArgumentParser(prog="pyinfra-cli-api")
