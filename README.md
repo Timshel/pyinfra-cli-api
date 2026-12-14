@@ -15,9 +15,7 @@ The idea is to initialize the `cli` in the `deploy` allowing to directly pass so
 from pyinfra.operations import files
 from pyinfra_cli_api import cli
 
-state = cli(
-    inventory="inventory.py"
-)
+state = cli(inventory="inventory.py")
 
 state.add_op(
     files.directory,
@@ -55,9 +53,7 @@ A limit parameter can be passed on initialization.
 ```python
 from pyinfra_cli_api import cli
 
-state = cli(
-    limit=["dedi-nginx"]
-)
+state = cli(limit=["dedi-nginx"])
 ```
 
 The cli still support the `--limit` parameter to further restrict it if needed.

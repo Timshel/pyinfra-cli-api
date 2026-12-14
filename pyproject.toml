@@ -1,6 +1,6 @@
 [project]
 name = "pyinfra-cli-api"
-version = "0.0.2"
+version = "0.0.3"
 description = "pyinfra cli api helper"
 readme = "README.md"
 authors = [
@@ -11,7 +11,7 @@ license-files = ["LICENSE.md"]
 
 requires-python = ">=3.11,<4.0"
 dependencies = [
-    "pyinfra==3.11.2",
+    "pyinfra==3.11.3",
 ]
 
 [project.urls]
@@ -19,8 +19,8 @@ repository = "https://github.com/timshel/pyinfra-cli-api"
 
 [dependency-groups]
 dev = [
-    "mypy==1.17.1",
-    "ruff==0.14.0",
+    "mypy==2.4.1",
+    "ruff==0.17.7",
 ]
 
 docs = [
